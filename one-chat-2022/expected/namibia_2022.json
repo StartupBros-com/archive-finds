@@ -1,0 +1,47 @@
+{
+ "Meteosat over 0°": {
+  "strongest_spot_near_blast_at_20:00": 28,
+  "strongest_spot_near_blast_at_20:15": 247,
+  "where_it_appears_at_20:15_lat_lon": [
+   -28.77,
+   11.34
+  ],
+  "red_green_blue_there_at_20:00": [
+   125,
+   120,
+   252
+  ],
+  "red_green_blue_there_at_20:15": [
+   252,
+   0,
+   148
+  ]
+ },
+ "Meteosat over the Indian Ocean": {
+  "strongest_spot_near_blast_at_20:00": 27,
+  "strongest_spot_near_blast_at_20:15": 250,
+  "where_it_appears_at_20:15_lat_lon": [
+   -28.87,
+   11.03
+  ],
+  "red_green_blue_there_at_20:00": [
+   107,
+   135,
+   252
+  ],
+  "red_green_blue_there_at_20:15": [
+   238,
+   0,
+   144
+  ]
+ },
+ "from_both_satellites": {
+  "lat_lon": [
+   -28.66,
+   11.26
+  ],
+  "height_km": 27.0,
+  "distance_from_nasa_position_km": 14.3,
+  "north_south_disagreement_km": 10.4
+ }
+}

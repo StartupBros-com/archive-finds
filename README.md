@@ -1,6 +1,6 @@
 # Archive finds
 
-Public archives hold far more pictures than anyone has time to look at. We asked AI agents plain questions about a few of them, and these four things turned up. AI agents found them and a second agent checked them. No outside expert has checked them yet.
+Public archives hold far more pictures than anyone has time to look at. We asked AI plain questions about a few of them, and these five things turned up. A second AI agent checked each one. No outside expert has checked them yet.
 
 ### A star that erupted in February 1935
 
@@ -26,6 +26,12 @@ Six days into the Iran-Iraq war, one frame shows smoke at the Basra refinery in 
 
 ![Basra and Abadan](refineries-1980/expected/basra-abadan.jpg)
 
+### Dust from a 2022 meteor, found by one ordinary Claude chat
+
+A single chat with nothing but web access took nine minutes to find this one: the dust from a meteor off Namibia, caught at night by two weather satellites. The exact question is in the folder. [Evidence and script](one-chat-2022)
+
+![Before and after, Meteosat](one-chat-2022/expected/namibia_2022.png)
+
 ## Check them yourself
 
 Each folder has a script that fetches the original pictures from the public archive and redraws ours. You need Python 3.12 and no accounts. The star, for example, on Mac or Linux (on Windows, activate with `venv\Scripts\activate`):
@@ -44,4 +50,4 @@ If you know of an earlier report, or you find a mistake, please [open an issue](
 
 ## Licence
 
-The scripts are under the MIT licence. The pictures come from the archives credited in each folder, which set their own terms: Harvard's DASCH project, NASA, NOAA, the Japan Meteorological Agency and the US Geological Survey.
+The scripts are under the MIT licence. The pictures come from the archives credited in each folder, which set their own terms: Harvard's DASCH project, NASA, NOAA, the Japan Meteorological Agency, the US Geological Survey and EUMETSAT.

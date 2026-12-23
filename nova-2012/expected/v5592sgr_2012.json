@@ -1,0 +1,29 @@
+{
+ "STEREO-A": {
+  "pictures": 68,
+  "june_scatter": 0.53,
+  "last_picture_with_nothing_july": 2.01,
+  "first_picture_with_the_nova_july": 2.26,
+  "brightest_picture_july": 4.51,
+  "strength_4_to_6_july": 17.7,
+  "strength_7_july": 14.6,
+  "strongest_of_300_other_places": 1.5,
+  "offset_from_nova_arcmin": 1.0
+ },
+ "STEREO-B": {
+  "pictures": 68,
+  "june_scatter": 0.22,
+  "last_picture_with_nothing_july": 1.51,
+  "first_picture_with_the_nova_july": 1.76,
+  "brightest_picture_july": 4.76,
+  "strength_4_to_6_july": 10.9,
+  "strength_7_july": 8.6,
+  "strongest_of_300_other_places": 3.2,
+  "offset_from_nova_arcmin": 0.7
+ },
+ "ground": {
+  "last_miss_july": -1.983,
+  "first_picture_july": 7.2,
+  "first_report_july": 7.496
+ }
+}

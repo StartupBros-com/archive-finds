@@ -1,0 +1,24 @@
+{
+ "event": "2020-10-23",
+ "nasa_cneos": [
+  {
+   "date": "2020-10-23 20:51:38",
+   "energy": "42.7",
+   "impact-e": "1.1",
+   "lat": "30.0",
+   "lat-dir": "N",
+   "lon": "71.9",
+   "lon-dir": "W",
+   "alt": "48.0",
+   "vel": null
+  }
+ ],
+ "files": [
+  "https://noaa-goes16.s3.amazonaws.com/ABI-L2-CMIPF/2020/297/20/OR_ABI-L2-CMIPF-M6C02_G16_s20202972040199_e20202972049507_c20202972049589.nc",
+  "https://noaa-goes16.s3.amazonaws.com/ABI-L2-CMIPF/2020/297/20/OR_ABI-L2-CMIPF-M6C02_G16_s20202972050199_e20202972059507_c20202972059596.nc",
+  "https://noaa-goes16.s3.amazonaws.com/ABI-L2-CMIPF/2020/297/20/OR_ABI-L2-CMIPF-M6C04_G16_s20202972040199_e20202972049507_c20202972049578.nc",
+  "https://noaa-goes16.s3.amazonaws.com/ABI-L2-CMIPF/2020/297/20/OR_ABI-L2-CMIPF-M6C04_G16_s20202972050199_e20202972059507_c20202972059594.nc",
+  "https://noaa-goes16.s3.amazonaws.com/ABI-L2-CMIPF/2020/297/21/OR_ABI-L2-CMIPF-M6C02_G16_s20202972100199_e20202972109507_c20202972109594.nc",
+  "https://noaa-goes16.s3.amazonaws.com/ABI-L2-CMIPF/2020/297/21/OR_ABI-L2-CMIPF-M6C04_G16_s20202972100199_e20202972109507_c20202972109579.nc"
+ ]
+}

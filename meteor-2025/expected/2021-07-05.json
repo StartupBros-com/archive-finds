@@ -1,0 +1,34 @@
+{
+ "event": "2021-07-05",
+ "nasa_cneos": [
+  {
+   "date": "2021-07-05 03:46:22",
+   "energy": "75.4",
+   "impact-e": "1.8",
+   "lat": "44.3",
+   "lat-dir": "N",
+   "lon": "164.2",
+   "lon-dir": "W",
+   "alt": "43.4",
+   "vel": "15.7"
+  }
+ ],
+ "files": [
+  "https://noaa-goes17.s3.amazonaws.com/ABI-L2-CMIPF/2021/186/03/OR_ABI-L2-CMIPF-M6C04_G17_s20211860340320_e20211860349386_c20211860349436.nc",
+  "https://noaa-goes17.s3.amazonaws.com/ABI-L2-CMIPF/2021/186/03/OR_ABI-L2-CMIPF-M6C04_G17_s20211860350320_e20211860359386_c20211860359438.nc",
+  "https://noaa-goes17.s3.amazonaws.com/ABI-L2-CMIPF/2021/186/04/OR_ABI-L2-CMIPF-M6C04_G17_s20211860400320_e20211860409386_c20211860409442.nc",
+  "https://noaa-himawari8.s3.amazonaws.com/AHI-L1b-FLDK/2021/07/05/0340/HS_H08_20210705_0340_B01_FLDK_R10_S0210.DAT.bz2",
+  "https://noaa-himawari8.s3.amazonaws.com/AHI-L1b-FLDK/2021/07/05/0350/HS_H08_20210705_0350_B01_FLDK_R10_S0210.DAT.bz2",
+  "https://noaa-himawari8.s3.amazonaws.com/AHI-L1b-FLDK/2021/07/05/0400/HS_H08_20210705_0400_B01_FLDK_R10_S0210.DAT.bz2"
+ ],
+ "cloud_goes17_03:50": {
+  "pixels": 5,
+  "peak_over_noise": 26.4
+ },
+ "position_goes17_himawari8": {
+  "lat": 44.264,
+  "lon": -164.316,
+  "height_km": 42.7,
+  "lines_of_sight_miss_km": 0.97
+ }
+}

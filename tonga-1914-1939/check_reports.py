@@ -94,7 +94,7 @@ def check_reports():
     rows = []
     for number, (name, read, fetch, words) in enumerate(REPORTS):
         text = get(fetch, f"report{number}").decode("utf-8", "replace")
-        if fetch.startswith("https://api.digitalnz.org"):
+        if fetch.startswith(NZ.split("{")[0]):
             text = json.loads(text)["record"]["fulltext"]
         if fetch.endswith(".html"):
             text = html.unescape(re.sub(r"<[^>]+>", " ", text))

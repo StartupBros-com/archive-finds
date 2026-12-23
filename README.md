@@ -1,6 +1,6 @@
 # Archive finds
 
-Public archives hold far more pictures than anyone has time to look at. We asked AI plain questions about a few of them, and these five things turned up. A second AI agent checked each one. No outside expert has checked them yet.
+Public archives hold far more pictures and old papers than anyone has time to look at. We asked AI plain questions about a few of them, and these six things turned up. A second AI agent checked each one. No outside expert has checked them yet.
 
 ### The biggest space rock explosion on NASA's 2025 list, seen from space
 
@@ -13,6 +13,12 @@ On 27 March 2025 a rock about 3 metres across blew up over the Pacific, 600 mile
 Observers in Japan reported a nova on 7 July 2012. Two NASA spacecraft that watch the space around the Sun had already caught it in the background of their pictures, about five days earlier. [Evidence and script](nova-2012)
 
 ![The nova in STEREO-A](nova-2012/expected/v5592sgr_2012.png)
+
+### A ship stuck in floating rock, and eruptions missing from the list
+
+In August 1917 a small ship in Tonga was stopped dead by a sea of floating volcanic rock. A bucket put over the side filled with rock and ash, and not a drop of water came in. The Smithsonian's public list of the world's eruptions shows nothing starting in Tonga that year. Old reports also have a volcano close by, Fonualei, erupting in 1915 and 1938, and the list has nothing starting there in those years either. [Evidence and script](tonga-1914-1939)
+
+![Where the ship met the floating rock](tonga-1914-1939/expected/map.png)
 
 ### A star that erupted in February 1935
 
@@ -34,7 +40,7 @@ Six days into the Iran-Iraq war, one frame shows smoke at the Basra refinery in 
 
 ## Check them yourself
 
-Each folder has a script that fetches the original pictures from the public archive and redraws ours. You need Python 3.12 and no accounts. The star, for example, on Mac or Linux (on Windows, activate with `venv\Scripts\activate`):
+Each folder has a script that fetches material from the public archives and redraws our pictures. You need Python 3.12 and no accounts. The star, for example, on Mac or Linux (on Windows, activate with `venv\Scripts\activate`):
 
     cd star-1935
     python3 -m venv venv
@@ -50,4 +56,4 @@ If you know of an earlier report, or you find a mistake, please [open an issue](
 
 ## Licence
 
-The scripts are under the MIT licence. The pictures come from the archives credited in each folder, which set their own terms: Harvard's DASCH project, NASA, NOAA, the Japan Meteorological Agency, the US Geological Survey and EUMETSAT.
+The scripts are under the MIT licence. The pictures come from the archives credited in each folder, which set their own terms: Harvard's DASCH project, NASA, NOAA, the Japan Meteorological Agency, the US Geological Survey, EUMETSAT and the Internet Archive.

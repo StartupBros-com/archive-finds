@@ -8,6 +8,17 @@ NOAA's weather satellites photographed the dust it left. In the GOES-16 scan abo
 
 The contrast is raised. In an ordinary view the shadow is hard to see.
 
+## How big it was
+
+These figures come from [NASA's fireball list](https://cneos.jpl.nasa.gov/fireballs/), read on 23 December 2026. NASA says the list is not complete.
+
+- **The largest of 2025.** At 2.4 kilotons it tops the 33 events listed for that year. The next is 1.8 kilotons, on 13 March.
+- **About twice a year.** The list has 37 events of 2.4 kilotons or more from 2005 to 2025, or 1.8 a year.
+- **Speed:** 21.3 km per second, about 47,600 miles per hour.
+- **Size:** about 44 tonnes, worked out from the energy and the speed. That makes it roughly 3 to 3.5 metres across, for rock of 3,300 down to 2,000 kg per cubic metre. This is our own estimate.
+- **Place:** about 970 km (600 miles) south of Cabo San Lucas, Mexico, where it was 9:05 in the morning.
+- **No warning that we know of.** It is not on [the list of asteroids found before they hit Earth](https://en.wikipedia.org/wiki/List_of_predicted_asteroid_impacts_on_Earth), which has none for 2025.
+
 ## Check it yourself
 
     pip install -r requirements.txt

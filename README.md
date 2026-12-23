@@ -2,35 +2,35 @@
 
 Public archives hold far more pictures than anyone has time to look at. We asked AI plain questions about a few of them, and these five things turned up. A second AI agent checked each one. No outside expert has checked them yet.
 
+### The biggest space rock explosion on NASA's 2025 list, seen from space
+
+On 27 March 2025 a rock about 3 metres across blew up over the Pacific, 600 miles south of Cabo San Lucas, with the energy of 2,400 tons of TNT. A weather satellite caught the dust cloud it left, and the cloud's shadow on the sea. [Evidence and script](meteor-2025)
+
+![Before and after, GOES-16](meteor-2025/expected/2025-03-27_goes16_before_after.png)
+
+### A nuclear explosion on a dead star, five days before anyone reported it
+
+Observers in Japan reported a nova on 7 July 2012. Two NASA spacecraft that watch the space around the Sun had already caught it in the background of their pictures, about five days earlier. [Evidence and script](nova-2012)
+
+![The nova in STEREO-A](nova-2012/expected/v5592sgr_2012.png)
+
 ### A star that erupted in February 1935
 
 A star too faint for a backyard telescope got about a thousand times brighter for a few weeks. Its one known bright eruption was in 2010, and Harvard's old glass photographs show one 75 years earlier. [Evidence and script](star-1935)
 
 ![Harvard plates from 1935](star-1935/expected/v1675her_1935.png)
 
-### A 2012 nova, days before it was reported
+### Dust from a 2022 meteor, found by one ordinary Claude chat
 
-Two NASA spacecraft that watch the space around the Sun photographed a nova about five days before observers in Japan reported it. [Evidence and script](nova-2012)
+A single chat with nothing but web access took nine minutes to find this one: the dust from a meteor off Namibia, caught at night by two weather satellites. The exact question is in the folder. [Evidence and script](one-chat-2022)
 
-![The nova in STEREO-A](nova-2012/expected/v5592sgr_2012.png)
-
-### A meteor's dust cloud and its shadow, 27 March 2025
-
-A weather satellite caught the dust from a meteor over the Pacific, and the cloud's shadow on the sea. [Evidence and script](meteor-2025)
-
-![Before and after, GOES-16](meteor-2025/expected/2025-03-27_goes16_before_after.png)
+![Before and after, Meteosat](one-chat-2022/expected/namibia_2022.png)
 
 ### Both sides burning in one spy-satellite photo, 28 September 1980
 
 Six days into the Iran-Iraq war, one frame shows smoke at the Basra refinery in Iraq and at Abadan in Iran. Other satellite photos of Abadan burning were already public. [Evidence and script](refineries-1980)
 
 ![Basra and Abadan](refineries-1980/expected/basra-abadan.jpg)
-
-### Dust from a 2022 meteor, found by one ordinary Claude chat
-
-A single chat with nothing but web access took nine minutes to find this one: the dust from a meteor off Namibia, caught at night by two weather satellites. The exact question is in the folder. [Evidence and script](one-chat-2022)
-
-![Before and after, Meteosat](one-chat-2022/expected/namibia_2022.png)
 
 ## Check them yourself
 

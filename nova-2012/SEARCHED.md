@@ -11,6 +11,8 @@ Searched on 22 and 23 December 2026 (UTC). We found no earlier mention of V5592 
 - Hachisu and Kato 2019 (arXiv:1905.10655), which uses STEREO curves for two other novae and not for this one
 - Mróz and others 2015 (arXiv:1504.08224) and Morii and others 2016 (arXiv:1601.04394)
 - The STEREO Heliospheric Imager team's publication list, June 2026
+- William Thompson's STEREO page on [another 2012 nova in Sagittarius](https://web.archive.org/web/20210226133005/https://stereo.gsfc.nasa.gov/~thompson/nova_sagittarii_2012/), from April
+- The blogs CometAl, whose author found that April nova in STEREO pictures, and Astroblog: neither mentions this nova in its posts from July to October 2012
 - Two GitHub collections of nova data, Bill-Gray/galnovae and chongatt/Nova-Dust-Research. The second gives a peak date of 7.0 July, give or take 4.3 days, taken from CBET 3166
 
 **Searched by name, nothing found**

@@ -1,0 +1,153 @@
+{
+ "reports": [
+  {
+   "report": "Northern Advocate, 1 March 1915",
+   "read it at": "https://paperspast.natlib.govt.nz/newspapers/NA19150301.2.23.37",
+   "words found": {
+    "fonua ley": true,
+    "is in active eruption": true,
+    "three hundred feet high": true
+   }
+  },
+  {
+   "report": "Poverty Bay Herald, 4 March 1915",
+   "read it at": "https://paperspast.natlib.govt.nz/newspapers/PBH19150304.2.7",
+   "words found": {
+    "at the end of december an eruption broke out": true,
+    "it was still in eruption": true,
+    "lava was being thrown about 300ft in the air": true
+   }
+  },
+  {
+   "report": "Colonist, 17 July 1915",
+   "read it at": "https://paperspast.natlib.govt.nz/newspapers/TC19150717.2.20",
+   "words found": {
+    "fanua lai": true,
+    "steamer atua": true,
+    "still active and emitting columns of smoke": true
+   }
+  },
+  {
+   "report": "Poverty Bay Herald, 14 September 1917",
+   "read it at": "https://paperspast.natlib.govt.nz/newspapers/PBH19170914.2.32",
+   "words found": {
+    "a drop of water entering": true,
+    "strong smell of sulphur and wet ashes": true,
+    "the samples obtained were not waterworn and still brittle": true
+   }
+  },
+  {
+   "report": "New Zealand Journal of Science and Technology, November 1921, page 210",
+   "read it at": "https://archive.org/details/newzealandj1419181922well/page/n1465",
+   "words found": {
+    "after the earthquake of the 26th june 1917": true,
+    "a large pumice field was observed in the open sea near the tongan islands": true
+   }
+  },
+  {
+   "report": "Pacific Islands Monthly, 15 January 1940, page 45",
+   "read it at": "https://pacificislandsmonthly.com/articles/1940-01-15-nla.obj-315332835/089-ten-days-on-wild.html",
+   "words found": {
+    "late in the afternoon of november 18": true,
+    "the crater was active no landing was made": true
+   }
+  },
+  {
+   "report": "Pacific Islands, volume 3, UK Naval Intelligence Division, 1944, page 29",
+   "read it at": "https://archive.org/details/in.ernet.dli.2015.275462/page/n49",
+   "words found": {
+    "fonualei was again active": true,
+    "it was in violent eruption": true
+   }
+  }
+ ],
+ "Smithsonian list, Tonga, 1910 to 1940": [
+  {
+   "volcano": "Tofua Arc at 20.9°S",
+   "kind": "Confirmed Eruption",
+   "start": "1911-8-16",
+   "end": null
+  },
+  {
+   "volcano": "Hunga Tonga-Hunga Ha'apai",
+   "kind": "Confirmed Eruption",
+   "start": "1912-4-29",
+   "end": null
+  },
+  {
+   "volcano": "Niuafo'ou",
+   "kind": "Confirmed Eruption",
+   "start": "1912-10-15",
+   "end": null
+  },
+  {
+   "volcano": "Fonuafo'ou",
+   "kind": "Uncertain Eruption",
+   "start": "1921-11-16",
+   "end": null
+  },
+  {
+   "volcano": "Tofua Arc at 20.9°S",
+   "kind": "Confirmed Eruption",
+   "start": "1923-7-1",
+   "end": null
+  },
+  {
+   "volcano": "Fonuafo'ou",
+   "kind": "Confirmed Eruption",
+   "start": "1927-10-4",
+   "end": "1928-9-16"
+  },
+  {
+   "volcano": "Niuafo'ou",
+   "kind": "Confirmed Eruption",
+   "start": "1929-7-25",
+   "end": "1929-7-26"
+  },
+  {
+   "volcano": "Tofua Arc at 21.3°S",
+   "kind": "Confirmed Eruption",
+   "start": "1932-12-1",
+   "end": null
+  },
+  {
+   "volcano": "Fonuafo'ou",
+   "kind": "Confirmed Eruption",
+   "start": "1933-4-16",
+   "end": null
+  },
+  {
+   "volcano": "Niuafo'ou",
+   "kind": "Confirmed Eruption",
+   "start": "1935-12-7",
+   "end": "1936-2-16"
+  },
+  {
+   "volcano": "Fonuafo'ou",
+   "kind": "Confirmed Eruption",
+   "start": "1936-6-16",
+   "end": null
+  },
+  {
+   "volcano": "Hunga Tonga-Hunga Ha'apai",
+   "kind": "Confirmed Eruption",
+   "start": "1937-7-2",
+   "end": null
+  },
+  {
+   "volcano": "Fonualei",
+   "kind": "Confirmed Eruption",
+   "start": "1939-6-16",
+   "end": null
+  }
+ ],
+ "dates": {
+  "Janet left Niuafo'ou": "Thursday 16 August 1917",
+  "the Sunday after": "Sunday 19 August 1917",
+  "Fonualei to Sydney, sea miles in a straight line": 2075,
+  "City of Hankow off Fonualei at 12 and 14 knots": [
+   "1938-07-07",
+   "1938-07-08"
+  ]
+ }
+}

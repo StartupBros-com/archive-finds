@@ -1,0 +1,6 @@
+numpy
+pillow
+h5py
+fsspec
+requests
+aiohttp

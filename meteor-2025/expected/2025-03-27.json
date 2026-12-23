@@ -1,0 +1,96 @@
+{
+ "event": "2025-03-27",
+ "nasa_cneos": [
+  {
+   "date": "2025-03-27 16:05:23",
+   "energy": "104.5",
+   "impact-e": "2.4",
+   "lat": "14.3",
+   "lat-dir": "N",
+   "lon": "111.5",
+   "lon-dir": "W",
+   "alt": "38.1",
+   "vel": "21.3"
+  }
+ ],
+ "files": [
+  "https://noaa-goes16.s3.amazonaws.com/ABI-L2-CMIPF/2025/086/15/OR_ABI-L2-CMIPF-M6C02_G16_s20250861550208_e20250861559516_c20250861559589.nc",
+  "https://noaa-goes16.s3.amazonaws.com/ABI-L2-CMIPF/2025/086/15/OR_ABI-L2-CMIPF-M6C04_G16_s20250861550208_e20250861559516_c20250861559557.nc",
+  "https://noaa-goes16.s3.amazonaws.com/ABI-L2-CMIPF/2025/086/16/OR_ABI-L2-CMIPF-M6C02_G16_s20250861610208_e20250861619516_c20250861619573.nc",
+  "https://noaa-goes16.s3.amazonaws.com/ABI-L2-CMIPF/2025/086/16/OR_ABI-L2-CMIPF-M6C02_G16_s20250861620208_e20250861629516_c20250861629580.nc",
+  "https://noaa-goes16.s3.amazonaws.com/ABI-L2-CMIPF/2025/086/16/OR_ABI-L2-CMIPF-M6C02_G16_s20250861630208_e20250861639516_c20250861639577.nc",
+  "https://noaa-goes16.s3.amazonaws.com/ABI-L2-CMIPF/2025/086/16/OR_ABI-L2-CMIPF-M6C04_G16_s20250861610208_e20250861619516_c20250861619566.nc",
+  "https://noaa-goes16.s3.amazonaws.com/ABI-L2-CMIPF/2025/086/16/OR_ABI-L2-CMIPF-M6C04_G16_s20250861620208_e20250861629516_c20250861629561.nc",
+  "https://noaa-goes16.s3.amazonaws.com/ABI-L2-CMIPF/2025/086/16/OR_ABI-L2-CMIPF-M6C04_G16_s20250861630208_e20250861639516_c20250861639566.nc",
+  "https://noaa-goes18.s3.amazonaws.com/ABI-L2-CMIPF/2025/086/15/OR_ABI-L2-CMIPF-M6C02_G18_s20250861550219_e20250861559528_c20250861559581.nc",
+  "https://noaa-goes18.s3.amazonaws.com/ABI-L2-CMIPF/2025/086/15/OR_ABI-L2-CMIPF-M6C04_G18_s20250861550219_e20250861559527_c20250861559582.nc",
+  "https://noaa-goes18.s3.amazonaws.com/ABI-L2-CMIPF/2025/086/16/OR_ABI-L2-CMIPF-M6C02_G18_s20250861610219_e20250861619527_c20250861619586.nc",
+  "https://noaa-goes18.s3.amazonaws.com/ABI-L2-CMIPF/2025/086/16/OR_ABI-L2-CMIPF-M6C02_G18_s20250861620219_e20250861629528_c20250861629584.nc",
+  "https://noaa-goes18.s3.amazonaws.com/ABI-L2-CMIPF/2025/086/16/OR_ABI-L2-CMIPF-M6C02_G18_s20250861630219_e20250861639528_c20250861639592.nc",
+  "https://noaa-goes18.s3.amazonaws.com/ABI-L2-CMIPF/2025/086/16/OR_ABI-L2-CMIPF-M6C04_G18_s20250861610219_e20250861619527_c20250861619580.nc",
+  "https://noaa-goes18.s3.amazonaws.com/ABI-L2-CMIPF/2025/086/16/OR_ABI-L2-CMIPF-M6C04_G18_s20250861620219_e20250861629528_c20250861629591.nc",
+  "https://noaa-goes18.s3.amazonaws.com/ABI-L2-CMIPF/2025/086/16/OR_ABI-L2-CMIPF-M6C04_G18_s20250861630219_e20250861639527_c20250861639595.nc"
+ ],
+ "cloud_goes16_16:10": {
+  "pixels": 4,
+  "peak_over_noise": 13.7
+ },
+ "cloud_goes18_16:10": {
+  "pixels": 6,
+  "peak_over_noise": 15.6
+ },
+ "cloud_goes16_16:20": {
+  "pixels": 4,
+  "peak_over_noise": 7.7
+ },
+ "cloud_goes18_16:20": {
+  "pixels": 4,
+  "peak_over_noise": 9.9
+ },
+ "position_16:10": {
+  "lat": 14.289,
+  "lon": -111.552,
+  "height_km": 33.3,
+  "lines_of_sight_miss_km": 0.22,
+  "km_from_cneos": 5.8,
+  "shadow_predicted_lat": 14.341,
+  "shadow_predicted_lon": -111.917
+ },
+ "position_16:20": {
+  "lat": 14.307,
+  "lon": -111.606,
+  "height_km": 34.3,
+  "lines_of_sight_miss_km": 0.33,
+  "km_from_cneos": 11.4,
+  "shadow_predicted_lat": 14.362,
+  "shadow_predicted_lon": -111.951
+ },
+ "shadow_goes16_15:50": {
+  "darkest_at_predicted_spot": -0.00095,
+  "clear_sea_controls": 689,
+  "controls_sd": 0.00033,
+  "darkest_control": -0.00095,
+  "controls_as_dark": 30
+ },
+ "shadow_goes16_16:10": {
+  "darkest_at_predicted_spot": -0.00349,
+  "clear_sea_controls": 491,
+  "controls_sd": 0.0003,
+  "darkest_control": -0.00095,
+  "controls_as_dark": 0
+ },
+ "shadow_goes18_15:50": {
+  "darkest_at_predicted_spot": -0.00095,
+  "clear_sea_controls": 1055,
+  "controls_sd": 0.00033,
+  "darkest_control": -0.00127,
+  "controls_as_dark": 17
+ },
+ "shadow_goes18_16:10": {
+  "darkest_at_predicted_spot": -0.00349,
+  "clear_sea_controls": 1080,
+  "controls_sd": 0.00041,
+  "darkest_control": -0.00127,
+  "controls_as_dark": 0
+ }
+}

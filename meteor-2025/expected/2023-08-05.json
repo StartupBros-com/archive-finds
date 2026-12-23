@@ -1,0 +1,39 @@
+{
+ "event": "2023-08-05",
+ "nasa_cneos": [
+  {
+   "date": "2023-08-05 19:54:49",
+   "energy": "172",
+   "impact-e": "3.8",
+   "lat": "19.9",
+   "lat-dir": "N",
+   "lon": "131.7",
+   "lon-dir": "W",
+   "alt": "44.0",
+   "vel": "21.8"
+  }
+ ],
+ "files": [
+  "https://noaa-goes16.s3.amazonaws.com/ABI-L2-CMIPF/2023/217/19/OR_ABI-L2-CMIPF-M6C04_G16_s20232171950202_e20232171959510_c20232171959560.nc",
+  "https://noaa-goes16.s3.amazonaws.com/ABI-L2-CMIPF/2023/217/20/OR_ABI-L2-CMIPF-M6C04_G16_s20232172000202_e20232172009510_c20232172009555.nc",
+  "https://noaa-goes16.s3.amazonaws.com/ABI-L2-CMIPF/2023/217/20/OR_ABI-L2-CMIPF-M6C04_G16_s20232172010202_e20232172019510_c20232172019562.nc",
+  "https://noaa-goes18.s3.amazonaws.com/ABI-L2-CMIPF/2023/217/19/OR_ABI-L2-CMIPF-M6C04_G18_s20232171950205_e20232171959513_c20232171959578.nc",
+  "https://noaa-goes18.s3.amazonaws.com/ABI-L2-CMIPF/2023/217/20/OR_ABI-L2-CMIPF-M6C04_G18_s20232172000205_e20232172009513_c20232172009563.nc",
+  "https://noaa-goes18.s3.amazonaws.com/ABI-L2-CMIPF/2023/217/20/OR_ABI-L2-CMIPF-M6C04_G18_s20232172010205_e20232172019513_c20232172019561.nc"
+ ],
+ "cloud_goes16_20:00": {
+  "pixels": 5,
+  "peak_over_noise": 6.6
+ },
+ "cloud_goes18_20:00": {
+  "pixels": 9,
+  "peak_over_noise": 15.0
+ },
+ "position_20:00": {
+  "lat": 19.85,
+  "lon": -131.993,
+  "height_km": 42.3,
+  "lines_of_sight_miss_km": 0.26,
+  "km_from_cneos": 31.2
+ }
+}

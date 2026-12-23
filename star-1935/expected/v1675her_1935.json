@@ -1,0 +1,110 @@
+{
+ "ai31990": {
+  "camera": "a second, smaller camera",
+  "exposure_middle": "1 February 1935, 08:25 UT",
+  "archive_pointing_error_arcsec_east_north": [
+   909,
+   -49
+  ],
+  "best_line_up_over_next_best": 2.75,
+  "stars_in_final_fit": 5,
+  "line_up_scatter_arcsec": 1.5,
+  "strength_at_V1675_Her": 7.1,
+  "strongest_of_4000_empty_places": 9.2,
+  "empty_places_as_strong": 7,
+  "catalogue_stars_seen_by_blue_magnitude": {
+   "12.0-12.5": "4 of 4",
+   "12.5-13.0": "5 of 5",
+   "13.0-13.5": "10 of 12",
+   "13.5-14.0": "9 of 11"
+  },
+  "approx_blue_magnitude": 12.6,
+  "magnitude_scatter": 0.3
+ },
+ "rh06441": {
+  "camera": "3-inch Ross-Fecker camera",
+  "exposure_middle": "6 February 1935, 10:14 UT",
+  "archive_pointing_error_arcsec_east_north": [
+   1,
+   -2
+  ],
+  "best_line_up_over_next_best": 4.92,
+  "stars_in_final_fit": 5,
+  "line_up_scatter_arcsec": 2.5,
+  "strength_at_V1675_Her": 24.9,
+  "strongest_of_4000_empty_places": 9.8,
+  "empty_places_as_strong": 0,
+  "catalogue_stars_seen_by_blue_magnitude": {
+   "12.0-12.5": "5 of 5",
+   "12.5-13.0": "5 of 5",
+   "13.0-13.5": "12 of 12",
+   "13.5-14.0": "11 of 11"
+  },
+  "approx_blue_magnitude": 12.5,
+  "magnitude_scatter": 0.3
+ },
+ "ai32001": {
+  "camera": "a second, smaller camera",
+  "exposure_middle": "7 February 1935, 09:39 UT",
+  "archive_pointing_error_arcsec_east_north": [
+   60,
+   -118
+  ],
+  "best_line_up_over_next_best": 4.13,
+  "stars_in_final_fit": 5,
+  "line_up_scatter_arcsec": 0.7,
+  "strength_at_V1675_Her": 7.3,
+  "strongest_of_4000_empty_places": 13.3,
+  "empty_places_as_strong": 11,
+  "catalogue_stars_seen_by_blue_magnitude": {
+   "12.0-12.5": "5 of 5",
+   "12.5-13.0": "5 of 5",
+   "13.0-13.5": "9 of 12",
+   "13.5-14.0": "5 of 11"
+  },
+  "approx_blue_magnitude": 12.6,
+  "magnitude_scatter": 0.2
+ },
+ "rh06447": {
+  "camera": "3-inch Ross-Fecker camera",
+  "exposure_middle": "7 February 1935, 10:00 UT",
+  "archive_pointing_error_arcsec_east_north": [
+   2,
+   -3
+  ],
+  "best_line_up_over_next_best": 5.36,
+  "stars_in_final_fit": 5,
+  "line_up_scatter_arcsec": 1.9,
+  "strength_at_V1675_Her": 37.8,
+  "strongest_of_4000_empty_places": 19.8,
+  "empty_places_as_strong": 0,
+  "catalogue_stars_seen_by_blue_magnitude": {
+   "12.0-12.5": "5 of 5",
+   "12.5-13.0": "5 of 5",
+   "13.0-13.5": "12 of 12",
+   "13.5-14.0": "11 of 11"
+  },
+  "approx_blue_magnitude": 12.5,
+  "magnitude_scatter": 0.2
+ },
+ "rh06556": {
+  "camera": "3-inch Ross-Fecker camera",
+  "exposure_middle": "26 April 1935, 06:44 UT",
+  "archive_pointing_error_arcsec_east_north": [
+   7,
+   -1
+  ],
+  "best_line_up_over_next_best": 3.99,
+  "stars_in_final_fit": 5,
+  "line_up_scatter_arcsec": 2.7,
+  "strength_at_V1675_Her": 0.8,
+  "strongest_of_4000_empty_places": 11.8,
+  "empty_places_as_strong": 2293,
+  "catalogue_stars_seen_by_blue_magnitude": {
+   "12.0-12.5": "5 of 5",
+   "12.5-13.0": "5 of 5",
+   "13.0-13.5": "12 of 12",
+   "13.5-14.0": "10 of 11"
+  }
+ }
+}

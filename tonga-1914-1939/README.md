@@ -68,7 +68,7 @@ We found no earlier list or study that has the 1914-15 eruption, or that says wh
 - Both 1915 reports came through one ship, the *Atua*, and the December start is second-hand.
 - July 1938 may not be a separate eruption. It could be an early start to the 1939 one. We found no report between July 1938 and June 1939 that would settle it.
 - The handbook does not say where its 8 July date came from. It may be the *City of Hankow* again, so do not count them as two witnesses.
-- A captain told [a Honolulu paper in February 1916](https://www.loc.gov/resource/sn82014682/1916-02-09/ed-1/?sp=6) that "the volcano of Funnu Lie, east of Fiji, was seen to be active". That is probably Fonualei, but the paper does not say when he saw it, and we do not rely on it.
+- A captain told [a Honolulu paper in February 1916](https://www.loc.gov/resource/sn82014682/1916-02-09/ed-1/?sp=6) that "the volcano of Funnu Lie, east of Fiji, was seen to be active". That is probably Fonualei, but the paper does not give the date of the sighting, and we do not rely on it.
 - We have not read two books that may cover some of this, by J. J. Richard (1962) and Karl Sapper (1927).
 - No outside expert has checked this.
 

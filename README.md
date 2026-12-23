@@ -16,7 +16,7 @@ Observers in Japan reported a nova on 7 July 2012. Two NASA spacecraft that watc
 
 ### A ship stuck in floating rock, and eruptions missing from the list
 
-In August 1917 a small ship in Tonga was stopped dead by a sea of floating volcanic rock. The captain dropped a bucket over the side, and not a drop of water came in. The Smithsonian's public list of the world's eruptions shows nothing starting in Tonga that year. Old reports also have a volcano close by, Fonualei, erupting in 1915 and 1938, and the list has nothing starting there in those years either. [Evidence and script](tonga-1914-1939)
+In August 1917 a small ship in Tonga was stopped dead by a sea of floating volcanic rock. A bucket put over the side filled with rock and ash, and not a drop of water came in. The Smithsonian's public list of the world's eruptions shows nothing starting in Tonga that year. Old reports also have a volcano close by, Fonualei, erupting in 1915 and 1938, and the list has nothing starting there in those years either. [Evidence and script](tonga-1914-1939)
 
 ![Where the ship met the floating rock](tonga-1914-1939/expected/map.png)
 
@@ -40,7 +40,7 @@ Six days into the Iran-Iraq war, one frame shows smoke at the Basra refinery in 
 
 ## Check them yourself
 
-Each folder has a script that fetches the originals from the public archive and redraws our pictures. You need Python 3.12 and no accounts. The star, for example, on Mac or Linux (on Windows, activate with `venv\Scripts\activate`):
+Each folder has a script that fetches material from the public archives and redraws our pictures. You need Python 3.12 and no accounts. The star, for example, on Mac or Linux (on Windows, activate with `venv\Scripts\activate`):
 
     cd star-1935
     python3 -m venv venv

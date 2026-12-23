@@ -1,6 +1,6 @@
 """Old reports of volcanic activity in Tonga, 1914 to 1939, checked against their sources.
 
-Fetches seven of the printed reports and looks for the words we quote, lists every Tongan
+Fetches seven of the printed reports and looks for key phrases in each, lists every Tongan
 eruption that the Smithsonian's public database starts between 1910 and 1940, works out two
 dates, and draws the map.
 
@@ -99,7 +99,7 @@ def check_reports():
         if fetch.endswith(".html"):
             text = html.unescape(re.sub(r"<[^>]+>", " ", text))
         text = plain(text)
-        found = {w: w in text or w.replace(" ", "") in text.replace(" ", "") for w in words}
+        found = {w: f" {w} " in f" {text} " for w in words}
         rows.append({"report": name, "read it at": read, "words found": found})
     return rows
 
@@ -211,8 +211,13 @@ def main():
         json.dump(result, file, indent=1, ensure_ascii=False)
     print(json.dumps(result, indent=1, ensure_ascii=False))
     missing = [r["report"] for r in result["reports"] if not all(r["words found"].values())]
-    print("All the quoted words were found." if not missing else f"NOT all found in: {missing}")
+    print("All the phrases were found." if not missing else f"NOT all found in: {missing}. "
+          "An archive may have sent an error page: delete the data folder and run it again.")
 
 
 if __name__ == "__main__":
-    main()
+    try:
+        main()
+    except Exception:
+        print("\nIf this is a bad download, delete the data folder and run it again.\n")
+        raise

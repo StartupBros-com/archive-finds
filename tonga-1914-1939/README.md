@@ -44,19 +44,20 @@ Old reports also have Fonualei, a small volcanic island close by, erupting in 19
 
 It takes under a minute and needs no account. Tested on Python 3.12. Our own output is in `expected/`.
 
-The script fetches seven of the printed reports and looks for the words we quote. It lists every eruption in Tonga that the Smithsonian's public database starts between 1910 and 1940, works out the two dates below, and draws the map.
+The script fetches seven of the printed reports and looks for key phrases in each. It lists every eruption in Tonga that the Smithsonian's public database starts between 1910 and 1940, works out the two dates below, and draws the map.
 
-For 1915 and 1917 it reads reprints in other New Zealand papers, because those can be fetched from [DigitalNZ](https://digitalnz.org), a public data service. The links above go to the fuller printings. Those, and the Sydney article, need a browser.
+For 1915 and 1917 it reads other New Zealand papers, because those can be fetched from [DigitalNZ](https://digitalnz.org), a public data service. Their wording differs a little from our quotes, which come from the papers linked above. Those, and the Sydney article, need a browser.
 
 **Two dates we worked out**
 
-- The newspapers print the day of the floating rock as Sunday 20 or 21 August 1917. But the log says the ship left on "Thursday, August 16th", and that was a Thursday. So the Sunday was the 19th.
+- The newspapers print the day of the floating rock as Sunday 20 or 21 August 1917. The Samoan paper says the ship left on "Thursday, August 16th", and that was a Thursday. The Auckland Star prints "Thursday, August 15", which was a Wednesday. Either way, the Sunday after was the 19th.
 - The Sydney paper does not give the night of the sighting. Fonualei is about 2,075 sea miles from Sydney. A ship coming straight at 12 to 14 knots and docking on 14 July would have passed it on 7 or 8 July 1938. The handbook says 8 July.
 
 ## What was already known
 
 - Fonualei is a well-known volcano. The Smithsonian lists confirmed eruptions there in 1791, 1846, 1906, 1939, 1951 and 1957.
 - [A 1921 scientific paper](https://archive.org/details/newzealandj1419181922well/page/n1465) says that after an earthquake on 26 June 1917 "a large pumice-field was observed in the open sea near the Tongan Islands". It gives no ship, position or date.
+- A 1920 travel book, [Frank Coffee's *Forty Years on the Pacific*](https://en.wikisource.org/wiki/Forty_Years_On_The_Pacific/Tonga), says the steamer *Ventura* logged "a sea of pumice" off Tonga in August 1917. It gives no day or position, and we have not found that log.
 - [Wikipedia's page on Fonualei](https://en.wikipedia.org/wiki/Fonualei) already mentions the July 1938 report and links to the same Sydney article.
 
 We found no earlier list or study that has the 1914-15 eruption, or that says where and on what day the 1917 rock was met. [SEARCHED.md](SEARCHED.md) lists where we looked and what we could not open.
@@ -67,8 +68,8 @@ We found no earlier list or study that has the 1914-15 eruption, or that says wh
 - Both 1915 reports came through one ship, the *Atua*, and the December start is second-hand.
 - July 1938 may not be a separate eruption. It could be an early start to the 1939 one. We found no report between July 1938 and June 1939 that would settle it.
 - The handbook does not say where its 8 July date came from. It may be the *City of Hankow* again, so do not count them as two witnesses.
-- A captain told [a Honolulu paper in February 1916](https://www.loc.gov/resource/sn82014682/1916-02-09/ed-1/?sp=6) that "the volcano of Funnu Lie, east of Fiji, was seen to be active". That is probably Fonualei, but we do not rely on it.
-- Two books likely to cover this, by J. J. Richard (1962) and Karl Sapper (1927), were not available to us. Some of this may be in them.
+- A captain told [a Honolulu paper in February 1916](https://www.loc.gov/resource/sn82014682/1916-02-09/ed-1/?sp=6) that "the volcano of Funnu Lie, east of Fiji, was seen to be active". That is probably Fonualei, but the paper does not say when he saw it, and we do not rely on it.
+- We have not read two books that may cover some of this, by J. J. Richard (1962) and Karl Sapper (1927).
 - No outside expert has checked this.
 
 ## Credits

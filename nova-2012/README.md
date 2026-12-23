@@ -1,6 +1,6 @@
 # A 2012 nova in NASA's STEREO pictures, days before it was reported
 
-V5592 Sagittarii, also called Nova Sagittarii 2012 No. 4, was reported on 7 July 2012 by several observers in Japan. NASA's two STEREO spacecraft, which watch the space around the Sun, had already photographed it. In their public pictures it is absent through 1 July, rises on 2 and 3 July, and is brightest around 4 July.
+V5592 Sagittarii, also called Nova Sagittarii 2012 No. 4, was reported on 7 July 2012 by several observers in Japan. NASA's two STEREO spacecraft, which watch the space around the Sun, had already photographed it. In their public pictures there is no sign of it on the morning of 1 July. It appears between that evening and the next morning, climbs through 3 July, and is brightest around 4 July.
 
 ![Before and after, and the brightness from both spacecraft](expected/v5592sgr_2012.png)
 

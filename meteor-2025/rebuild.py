@@ -31,7 +31,7 @@ OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "out")
 EQ, PO = 6378137.0, 6356752.31414  # GRS80, as in the GOES files
 E2 = 1 - (PO / EQ) ** 2
 
-# lat, lon, height (m) and energy are NASA CNEOS values, fetched again and compared at run time
+# lat, lon, height (m) and energy are NASA CNEOS values, fetched again and printed at run time
 EVENTS = {
     "2025-03-27": dict(time="16:05:23", lat=14.3, lon=-111.5, h=38100, kt=2.4, sats=(16, 18), before="15:50", after="16:10", later=("16:20", "16:30"), measure=("16:10", "16:20"), shadow=True),
     "2023-08-05": dict(time="19:54:49", lat=19.9, lon=-131.7, h=44000, kt=3.8, sats=(16, 18), before="19:50", after="20:00", later=("20:10",), measure=("20:00",), shadow=False),
@@ -40,7 +40,6 @@ EVENTS = {
 }
 
 
-# ---------- geometry ----------
 def ecef(lat, lon, h=0.0):
     la, lo = math.radians(lat), math.radians(lon)
     n = EQ / math.sqrt(1 - E2 * math.sin(la) ** 2)
@@ -106,7 +105,6 @@ def down_sun(p, s):
     return p - s * ((-b - math.sqrt(b * b - 4 * a * c)) / (2 * a))
 
 
-# ---------- data ----------
 def get(url, timeout=60):
     return urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "meteor-rebuild/1"}), timeout=timeout).read()
 
@@ -160,7 +158,6 @@ def himawari(day, hhmm, lat, lon, h, half=60):
     raise SystemExit("Himawari segment not found")
 
 
-# ---------- measurement ----------
 def cloud_centre(after, before, reach=18):
     """Brightest new blob near the CNEOS position in band 4 (1.37 micron: sees only what is above the moist air)."""
     d = after["a"] - before["a"]
@@ -203,7 +200,6 @@ def shadow_contrast(win):
     return dict(darkest_at_predicted_spot=round(min(near), 5), clear_sea_controls=len(far), controls_sd=round(float(far.std()), 5), darkest_control=round(float(far.min()), 5), controls_as_dark=int((far <= min(near)).sum()))
 
 
-# ---------- pictures ----------
 def font(size):
     for f in ("DejaVuSans.ttf", "/usr/share/fonts/truetype/dejavu/DejaVuSans.ttf", "Arial.ttf"):
         try:

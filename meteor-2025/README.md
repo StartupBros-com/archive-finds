@@ -13,7 +13,7 @@ The contrast is raised. In an ordinary view the shadow is hard to see.
     pip install -r requirements.txt
     python rebuild.py
 
-Tested on Python 3.12. On 3.15 the install failed, because h5py had no ready-made build for it. It takes under a minute. The script reads small windows of the raw files in NOAA's public archive, asks NASA for the event record, redraws the pictures and prints the numbers. No account is needed. Our own output is in `expected/`.
+Tested on Python 3.12. On 3.15 the install failed, because h5py had no ready-made build for it. It takes one to three minutes. The script reads small windows of the raw files in NOAA's public archive, asks NASA for the event record, redraws the pictures and prints the numbers. No account is needed. Our own output is in `expected/`.
 
 ## What the script measures
 
@@ -45,7 +45,7 @@ Satellites have photographed meteor dust before.
 
 - Cuba, 1 February 2019: a debris cloud and its faint shadow, [CIMSS Satellite Blog](https://cimss.ssec.wisc.edu/satellite-blog/archives/31584).
 - Bering Sea, 18 December 2018: a debris trail, [CIMSS Satellite Blog](https://cimss.ssec.wisc.edu/satellite-blog/archives/32516), and [Borovička and others](https://arxiv.org/abs/2010.13597), who describe the trail and its shadow.
-- NASA already lists all four events here, with their lightning-sensor flashes.
+- NASA already lists all four events on its [public fireball site](https://neo-bolide.ndc.nasa.gov), with their lightning-sensor flashes.
 
 We found no earlier publication of these particular pictures. `SEARCHED.md` lists where we looked and what we could not open.
 

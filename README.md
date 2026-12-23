@@ -28,9 +28,11 @@ Six days into the Iran-Iraq war, one frame shows smoke at the Basra refinery in 
 
 ## Check them yourself
 
-Each folder has a script that fetches the original pictures from the public archive and redraws ours. You need Python 3.12 and no accounts. The star, for example:
+Each folder has a script that fetches the original pictures from the public archive and redraws ours. You need Python 3.12 and no accounts. The star, for example, on Mac or Linux (on Windows, activate with `venv\Scripts\activate`):
 
     cd star-1935
+    python3 -m venv venv
+    . venv/bin/activate
     pip install -r requirements.txt
     python check_plates.py
 

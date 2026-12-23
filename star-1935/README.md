@@ -13,7 +13,7 @@ The red circles mark the star's catalogued place. The pictures from 6 and 7 Febr
     pip install -r requirements.txt
     python check_plates.py
 
-It takes one to two minutes, needs no account, and uses only Harvard's public plate archive and a public star catalogue. Tested on Python 3.12. Our own output is in `expected/`.
+It takes one to three minutes, needs no account, and uses only Harvard's public plate archive and a public star catalogue. Tested on Python 3.12. Our own output is in `expected/`.
 
 ## What the script measures
 
@@ -27,7 +27,7 @@ It lines up each plate with other stars, never with V1675 Her itself, then measu
 | RH 6447 | 7 Feb 1935, 10:00 | 37.8 | none | about 12.5 |
 | RH 6556 | 26 Apr 1935, 06:44 | 0.8 | 2,293 | not seen; all 22 catalogue stars from 12.0 to 13.5 are |
 
-A second agent measured the 1935 plates with its own code. It was given the plates and the position, and was not told what to expect. It found the star on the same four February plates, with blue magnitudes of 12.6, 13.2, 12.8 and 12.8. So the star was at roughly magnitude 12.5 to 13, and we would not read a change from night to night into these numbers.
+A second agent measured the 1935 plates with its own code. It was given the plates and the position, and was not told what to expect. It found the star on the same four February plates, with blue magnitudes of 12.6, 13.2, 12.8 and 12.8. So the star was at roughly magnitude 12.5 to 13.2, and we would not read a change from night to night into these numbers.
 
 The second camera's two plates are weaker evidence. Each has a few flaws as strong as the star's spot, so neither would be enough alone. Both have a spot in the right place, and both show every catalogue star of similar brightness.
 
@@ -36,9 +36,9 @@ Harvard's automatic pointing for AI 31990 is off by a quarter of a degree. We fo
 ## Why we think it is this star
 
 - The spot is at the same place on every date, so it is not an asteroid.
-- On the sharper camera it is within about 2 arcseconds of where Gaia's measured motion puts V1675 Her in 1935. Other stars on the plates scatter by about the same amount.
+- On the sharper camera it is within about 2 arcseconds of where Gaia's measured motion puts V1675 Her in 1935. Other stars on the plates scatter by about the same amount. We measured this separately, and the script does not print it.
 - Gaia lists no other star within 30 arcseconds.
-- The brightness, about 12.5 to 13, matches the 2010 eruption, which was found at 12.0 and was near 13.0 four days later.
+- The brightness, about 12.5 to 13.2, is close to the 2010 eruption, which was found at 12.0 and was near 13.0 four days later.
 - Two further plates, AC 32575 (28 February) and AX 3373 (9 March), show nothing there. They reach about magnitude 13 to 14.
 
 ## What we looked for and did not find

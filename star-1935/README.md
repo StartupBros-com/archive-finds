@@ -29,7 +29,7 @@ It lines up each plate with other stars, never with V1675 Her itself, then measu
 
 A second agent measured the 1935 plates with its own code. It was given the plates and the position, and was not told what to expect. It found the star on the same four February plates.
 
-That agent first gave blue magnitudes of 12.6, 13.2, 12.8 and 12.8. The 13.2, for plate RH 6441, was too faint. Its brightness scale was a straight line drawn mostly through fainter stars, and bright stars level off on this plate. With comparison stars about as bright as V1675 Her, the same data give 12.8 for both RH plates. A third measurement, by adding up the light in a small circle, gives 12.6 to 12.8 for both. Our best figure for 6 and 7 February is 12.7, give or take 0.2, with no sign of a change between the two nights.
+That agent first gave blue magnitudes of 12.6, 13.2, 12.8 and 12.8. The 13.2, for plate RH 6441, was too faint. Its brightness scale was a straight line drawn mostly through fainter stars, and bright stars level off on this plate. With comparison stars about as bright as V1675 Her, the same data give 12.8 for both RH plates. A third measurement, by adding up the light in a small circle, gives 12.6 to 12.8 for both. Our best figure for 6 and 7 February is 12.7, give or take 0.2, with no sign of a change between the two nights. The script's quicker method gives the 12.5 in the table, which agrees within the errors.
 
 The second camera's two plates are weaker evidence. Each has a few flaws as strong as the star's spot, so neither would be enough alone. Both have a spot in the right place, and both show every catalogue star of similar brightness.
 

@@ -43,13 +43,13 @@ The separate agent also found:
 
 - The spot drifts west at about 18 metres per second and fades by about 21:00. A weather model has the wind at that height blowing the same way at 19 metres per second.
 - It is not there at the same time on 6 or 8 February.
-- In 70 evening pictures from 31 January to 13 February, this was the only small pink spot that appeared suddenly in both satellites. The settings for that test were chosen after we had seen the spot.
+- We looked at five evening pictures a day from 31 January to 13 February. In the 56 that had an earlier picture that evening to compare with, this was the only small pink spot that appeared suddenly in both satellites. The settings for that test were chosen after we had seen the spot.
 
 ## What was already known
 
 - The explosion itself is on NASA's list, and [Hupe and others](https://meetingorganizer.copernicus.org/EGU24/EGU24-7566.html) studied its sound waves in 2024. Their abstract does not mention satellite pictures.
 - Satellites have seen meteor dust many times. The [meteor folder](../meteor-2025) lists earlier cases.
-- [A paper on the 2023 Queensland meteor](https://iopscience.iop.org/article/10.3847/1538-3881/ae9285) claims the first night-time detection of a meteor dust cloud from this kind of satellite that also measured the dust's mass. We measured no mass, and we do not call ours a first.
+- [A paper on the 2023 Queensland meteor](https://iopscience.iop.org/article/10.3847/1538-3881/ae9285) says: "We report the first nighttime detection and mass quantification of a bolide dust cloud from geostationary orbit". Our 2022 cloud is also a night-time one, seen from the same kind of orbit. We measured no mass, and we do not call ours a first.
 
 We found no earlier mention of this dust cloud. [SEARCHED.md](SEARCHED.md) lists where we looked and what we could not open.
 

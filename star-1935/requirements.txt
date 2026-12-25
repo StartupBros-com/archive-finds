@@ -1,4 +1,4 @@
 astropy
 numpy
-pillow>=10.4.0
+pillow>=13.0.0
 scipy
